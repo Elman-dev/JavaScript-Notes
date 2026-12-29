@@ -1,2 +1,2 @@
 # JavaScript-Notes
-My all JS notes 
+All my JS notes 
